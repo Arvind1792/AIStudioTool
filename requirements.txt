@@ -3,3 +3,5 @@ uvicorn
 gunicorn
 pydantic[email]
 fastmcp
+azure-search-documents 
+openai
